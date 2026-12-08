@@ -1,4 +1,4 @@
-# CricketMind - Fan Arena Dashboard
+# CricketMind
 
 ![CricketMind Banner](apps/web/public/Banner.png)
 
